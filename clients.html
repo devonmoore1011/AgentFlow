@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AgentFlow — Clients</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header>
+    <div class="brand">AgentFlow</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="chat.html">Chat</a>
+      <a href="invoices.html">Invoices</a>
+      <a class="active" href="clients.html">Clients</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Client List</h1>
+    <p class="subtitle">Page #4 — first name, last name, service, address, number, email. Missing fields show as —.</p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>First Name</th>
+          <th>Last Name</th>
+          <th>Service</th>
+          <th>Address</th>
+          <th>Number</th>
+          <th>Email</th>
+          <th></th>
+        </tr>
+      </thead>
+      <tbody id="clients-body"></tbody>
+    </table>
+  </main>
+
+  <script src="assets/data.js"></script>
+  <script src="assets/app.js"></script>
+  <script>renderClientsTable("clients-body");</script>
+</body>
+</html>

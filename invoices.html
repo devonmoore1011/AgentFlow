@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AgentFlow — Invoices</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header>
+    <div class="brand">AgentFlow</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="chat.html">Chat</a>
+      <a class="active" href="invoices.html">Invoices</a>
+      <a href="clients.html">Clients</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Invoices</h1>
+    <p class="subtitle">Each invoice links to its own page.</p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Invoice #</th>
+          <th>Client</th>
+          <th>Date</th>
+          <th>Amount</th>
+          <th>Status</th>
+          <th></th>
+        </tr>
+      </thead>
+      <tbody id="invoices-body"></tbody>
+    </table>
+  </main>
+
+  <script src="assets/data.js"></script>
+  <script src="assets/app.js"></script>
+  <script>renderInvoicesTable("invoices-body");</script>
+</body>
+</html>
